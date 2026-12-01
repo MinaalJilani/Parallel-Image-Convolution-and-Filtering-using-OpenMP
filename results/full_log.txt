@@ -1,0 +1,271 @@
+Workload: synthetic image, 4000x3000, 3 channel(s), 137 MB as float
+Logical processors visible to OpenMP: 12
+Note: 16 threads is more than the 12 logical processors here, so expect speedup to flatten or drop at that count.
+[threads  ] blur     k=15 sequential    4938.39 ms
+[threads  ] blur     k=15 row        t=1  static  chunk=0      4807.53 ms  speedup  1.03x
+[threads  ] blur     k=15 row        t=2  static  chunk=0      2650.56 ms  speedup  1.86x
+[threads  ] blur     k=15 row        t=4  static  chunk=0      1837.83 ms  speedup  2.69x
+[threads  ] blur     k=15 row        t=8  static  chunk=0      1133.82 ms  speedup  4.36x
+[threads  ] blur     k=15 row        t=16 static  chunk=0       986.63 ms  speedup  5.01x
+[threads  ] sharpen  k=3  sequential     401.69 ms
+[threads  ] sharpen  k=3  row        t=1  static  chunk=0       371.59 ms  speedup  1.08x
+[threads  ] sharpen  k=3  row        t=2  static  chunk=0       234.85 ms  speedup  1.71x
+[threads  ] sharpen  k=3  row        t=4  static  chunk=0       171.19 ms  speedup  2.35x
+[threads  ] sharpen  k=3  row        t=8  static  chunk=0       107.31 ms  speedup  3.74x
+[threads  ] sharpen  k=3  row        t=16 static  chunk=0        83.50 ms  speedup  4.81x
+[threads  ] edge     k=3  sequential      35.07 ms
+[threads  ] edge     k=3  row        t=1  static  chunk=0        33.53 ms  speedup  1.05x
+[threads  ] edge     k=3  row        t=2  static  chunk=0        17.98 ms  speedup  1.95x
+[threads  ] edge     k=3  row        t=4  static  chunk=0        17.89 ms  speedup  1.96x
+[threads  ] edge     k=3  row        t=8  static  chunk=0        11.27 ms  speedup  3.11x
+[threads  ] edge     k=3  row        t=16 static  chunk=0        11.86 ms  speedup  2.96x
+[schedule ] blur     k=15 row        t=1  static  chunk=0      4836.04 ms  speedup  1.02x
+[schedule ] blur     k=15 row        t=1  static  chunk=1      4736.21 ms  speedup  1.04x
+[schedule ] blur     k=15 row        t=1  static  chunk=64     4827.23 ms  speedup  1.02x
+[schedule ] blur     k=15 row        t=1  dynamic chunk=0      4820.94 ms  speedup  1.02x
+[schedule ] blur     k=15 row        t=1  dynamic chunk=1      4863.68 ms  speedup  1.02x
+[schedule ] blur     k=15 row        t=1  dynamic chunk=64     4829.19 ms  speedup  1.02x
+[schedule ] blur     k=15 row        t=1  guided  chunk=0      4750.08 ms  speedup  1.04x
+[schedule ] blur     k=15 row        t=1  guided  chunk=1      4827.58 ms  speedup  1.02x
+[schedule ] blur     k=15 row        t=1  guided  chunk=64     4927.09 ms  speedup  1.00x
+[schedule ] blur     k=15 row        t=2  static  chunk=0      2734.35 ms  speedup  1.81x
+[schedule ] blur     k=15 row        t=2  static  chunk=1      2683.95 ms  speedup  1.84x
+[schedule ] blur     k=15 row        t=2  static  chunk=64     2738.49 ms  speedup  1.80x
+[schedule ] blur     k=15 row        t=2  dynamic chunk=0      2697.17 ms  speedup  1.83x
+[schedule ] blur     k=15 row        t=2  dynamic chunk=1      2855.45 ms  speedup  1.73x
+[schedule ] blur     k=15 row        t=2  dynamic chunk=64     2633.35 ms  speedup  1.88x
+[schedule ] blur     k=15 row        t=2  guided  chunk=0      2750.80 ms  speedup  1.80x
+[schedule ] blur     k=15 row        t=2  guided  chunk=1      2717.28 ms  speedup  1.82x
+[schedule ] blur     k=15 row        t=2  guided  chunk=64     2716.23 ms  speedup  1.82x
+[schedule ] blur     k=15 row        t=4  static  chunk=0      1768.94 ms  speedup  2.79x
+[schedule ] blur     k=15 row        t=4  static  chunk=1      1766.28 ms  speedup  2.80x
+[schedule ] blur     k=15 row        t=4  static  chunk=64     1798.21 ms  speedup  2.75x
+[schedule ] blur     k=15 row        t=4  dynamic chunk=0      1750.72 ms  speedup  2.82x
+[schedule ] blur     k=15 row        t=4  dynamic chunk=1      1750.63 ms  speedup  2.82x
+[schedule ] blur     k=15 row        t=4  dynamic chunk=64     1768.84 ms  speedup  2.79x
+[schedule ] blur     k=15 row        t=4  guided  chunk=0      1777.47 ms  speedup  2.78x
+[schedule ] blur     k=15 row        t=4  guided  chunk=1      1751.63 ms  speedup  2.82x
+[schedule ] blur     k=15 row        t=4  guided  chunk=64     1784.68 ms  speedup  2.77x
+[schedule ] blur     k=15 row        t=8  static  chunk=0      1136.49 ms  speedup  4.35x
+[schedule ] blur     k=15 row        t=8  static  chunk=1      1131.59 ms  speedup  4.36x
+[schedule ] blur     k=15 row        t=8  static  chunk=64     1232.71 ms  speedup  4.01x
+[schedule ] blur     k=15 row        t=8  dynamic chunk=0      1190.08 ms  speedup  4.15x
+[schedule ] blur     k=15 row        t=8  dynamic chunk=1      1181.19 ms  speedup  4.18x
+[schedule ] blur     k=15 row        t=8  dynamic chunk=64     1201.33 ms  speedup  4.11x
+[schedule ] blur     k=15 row        t=8  guided  chunk=0      1206.34 ms  speedup  4.09x
+[schedule ] blur     k=15 row        t=8  guided  chunk=1      1231.68 ms  speedup  4.01x
+[schedule ] blur     k=15 row        t=8  guided  chunk=64     1251.19 ms  speedup  3.95x
+[schedule ] blur     k=15 row        t=16 static  chunk=0      1183.48 ms  speedup  4.17x
+[schedule ] blur     k=15 row        t=16 static  chunk=1      1143.87 ms  speedup  4.32x
+[schedule ] blur     k=15 row        t=16 static  chunk=64     1208.01 ms  speedup  4.09x
+[schedule ] blur     k=15 row        t=16 dynamic chunk=0      1082.33 ms  speedup  4.56x
+[schedule ] blur     k=15 row        t=16 dynamic chunk=1      1021.38 ms  speedup  4.84x
+[schedule ] blur     k=15 row        t=16 dynamic chunk=64     1044.76 ms  speedup  4.73x
+[schedule ] blur     k=15 row        t=16 guided  chunk=0      1016.91 ms  speedup  4.86x
+[schedule ] blur     k=15 row        t=16 guided  chunk=1      1039.79 ms  speedup  4.75x
+[schedule ] blur     k=15 row        t=16 guided  chunk=64     1132.77 ms  speedup  4.36x
+[schedule ] sharpen  k=3  row        t=1  static  chunk=0       386.33 ms  speedup  1.04x
+[schedule ] sharpen  k=3  row        t=1  static  chunk=1       394.33 ms  speedup  1.02x
+[schedule ] sharpen  k=3  row        t=1  static  chunk=64      380.27 ms  speedup  1.06x
+[schedule ] sharpen  k=3  row        t=1  dynamic chunk=0       384.13 ms  speedup  1.05x
+[schedule ] sharpen  k=3  row        t=1  dynamic chunk=1       393.90 ms  speedup  1.02x
+[schedule ] sharpen  k=3  row        t=1  dynamic chunk=64      383.30 ms  speedup  1.05x
+[schedule ] sharpen  k=3  row        t=1  guided  chunk=0       379.91 ms  speedup  1.06x
+[schedule ] sharpen  k=3  row        t=1  guided  chunk=1       371.96 ms  speedup  1.08x
+[schedule ] sharpen  k=3  row        t=1  guided  chunk=64      379.66 ms  speedup  1.06x
+[schedule ] sharpen  k=3  row        t=2  static  chunk=0       226.14 ms  speedup  1.78x
+[schedule ] sharpen  k=3  row        t=2  static  chunk=1       219.37 ms  speedup  1.83x
+[schedule ] sharpen  k=3  row        t=2  static  chunk=64      222.56 ms  speedup  1.80x
+[schedule ] sharpen  k=3  row        t=2  dynamic chunk=0       232.57 ms  speedup  1.73x
+[schedule ] sharpen  k=3  row        t=2  dynamic chunk=1       235.84 ms  speedup  1.70x
+[schedule ] sharpen  k=3  row        t=2  dynamic chunk=64      234.40 ms  speedup  1.71x
+[schedule ] sharpen  k=3  row        t=2  guided  chunk=0       228.52 ms  speedup  1.76x
+[schedule ] sharpen  k=3  row        t=2  guided  chunk=1       227.40 ms  speedup  1.77x
+[schedule ] sharpen  k=3  row        t=2  guided  chunk=64      228.43 ms  speedup  1.76x
+[schedule ] sharpen  k=3  row        t=4  static  chunk=0       163.22 ms  speedup  2.46x
+[schedule ] sharpen  k=3  row        t=4  static  chunk=1       163.88 ms  speedup  2.45x
+[schedule ] sharpen  k=3  row        t=4  static  chunk=64      163.93 ms  speedup  2.45x
+[schedule ] sharpen  k=3  row        t=4  dynamic chunk=0       151.97 ms  speedup  2.64x
+[schedule ] sharpen  k=3  row        t=4  dynamic chunk=1       148.90 ms  speedup  2.70x
+[schedule ] sharpen  k=3  row        t=4  dynamic chunk=64      154.51 ms  speedup  2.60x
+[schedule ] sharpen  k=3  row        t=4  guided  chunk=0       162.63 ms  speedup  2.47x
+[schedule ] sharpen  k=3  row        t=4  guided  chunk=1       167.17 ms  speedup  2.40x
+[schedule ] sharpen  k=3  row        t=4  guided  chunk=64      159.29 ms  speedup  2.52x
+[schedule ] sharpen  k=3  row        t=8  static  chunk=0       104.14 ms  speedup  3.86x
+[schedule ] sharpen  k=3  row        t=8  static  chunk=1       103.55 ms  speedup  3.88x
+[schedule ] sharpen  k=3  row        t=8  static  chunk=64      105.76 ms  speedup  3.80x
+[schedule ] sharpen  k=3  row        t=8  dynamic chunk=0        89.74 ms  speedup  4.48x
+[schedule ] sharpen  k=3  row        t=8  dynamic chunk=1        89.16 ms  speedup  4.51x
+[schedule ] sharpen  k=3  row        t=8  dynamic chunk=64       95.35 ms  speedup  4.21x
+[schedule ] sharpen  k=3  row        t=8  guided  chunk=0        93.09 ms  speedup  4.32x
+[schedule ] sharpen  k=3  row        t=8  guided  chunk=1        93.00 ms  speedup  4.32x
+[schedule ] sharpen  k=3  row        t=8  guided  chunk=64       99.10 ms  speedup  4.05x
+[schedule ] sharpen  k=3  row        t=16 static  chunk=0        87.92 ms  speedup  4.57x
+[schedule ] sharpen  k=3  row        t=16 static  chunk=1        85.38 ms  speedup  4.70x
+[schedule ] sharpen  k=3  row        t=16 static  chunk=64       84.68 ms  speedup  4.74x
+[schedule ] sharpen  k=3  row        t=16 dynamic chunk=0        75.29 ms  speedup  5.34x
+[schedule ] sharpen  k=3  row        t=16 dynamic chunk=1        74.54 ms  speedup  5.39x
+[schedule ] sharpen  k=3  row        t=16 dynamic chunk=64       81.12 ms  speedup  4.95x
+[schedule ] sharpen  k=3  row        t=16 guided  chunk=0        81.38 ms  speedup  4.94x
+[schedule ] sharpen  k=3  row        t=16 guided  chunk=1        78.87 ms  speedup  5.09x
+[schedule ] sharpen  k=3  row        t=16 guided  chunk=64       81.45 ms  speedup  4.93x
+[schedule ] edge     k=3  row        t=1  static  chunk=0        34.02 ms  speedup  1.03x
+[schedule ] edge     k=3  row        t=1  static  chunk=1        34.63 ms  speedup  1.01x
+[schedule ] edge     k=3  row        t=1  static  chunk=64       33.01 ms  speedup  1.06x
+[schedule ] edge     k=3  row        t=1  dynamic chunk=0        32.90 ms  speedup  1.07x
+[schedule ] edge     k=3  row        t=1  dynamic chunk=1        33.59 ms  speedup  1.04x
+[schedule ] edge     k=3  row        t=1  dynamic chunk=64       34.08 ms  speedup  1.03x
+[schedule ] edge     k=3  row        t=1  guided  chunk=0        34.64 ms  speedup  1.01x
+[schedule ] edge     k=3  row        t=1  guided  chunk=1        38.85 ms  speedup  0.90x
+[schedule ] edge     k=3  row        t=1  guided  chunk=64       36.19 ms  speedup  0.97x
+[schedule ] edge     k=3  row        t=2  static  chunk=0        22.64 ms  speedup  1.55x
+[schedule ] edge     k=3  row        t=2  static  chunk=1        16.78 ms  speedup  2.09x
+[schedule ] edge     k=3  row        t=2  static  chunk=64       16.22 ms  speedup  2.16x
+[schedule ] edge     k=3  row        t=2  dynamic chunk=0        17.12 ms  speedup  2.05x
+[schedule ] edge     k=3  row        t=2  dynamic chunk=1        17.24 ms  speedup  2.03x
+[schedule ] edge     k=3  row        t=2  dynamic chunk=64       19.31 ms  speedup  1.82x
+[schedule ] edge     k=3  row        t=2  guided  chunk=0        16.64 ms  speedup  2.11x
+[schedule ] edge     k=3  row        t=2  guided  chunk=1        16.82 ms  speedup  2.08x
+[schedule ] edge     k=3  row        t=2  guided  chunk=64       21.91 ms  speedup  1.60x
+[schedule ] edge     k=3  row        t=4  static  chunk=0        17.21 ms  speedup  2.04x
+[schedule ] edge     k=3  row        t=4  static  chunk=1        16.97 ms  speedup  2.07x
+[schedule ] edge     k=3  row        t=4  static  chunk=64       15.77 ms  speedup  2.22x
+[schedule ] edge     k=3  row        t=4  dynamic chunk=0        15.47 ms  speedup  2.27x
+[schedule ] edge     k=3  row        t=4  dynamic chunk=1        15.51 ms  speedup  2.26x
+[schedule ] edge     k=3  row        t=4  dynamic chunk=64       14.95 ms  speedup  2.35x
+[schedule ] edge     k=3  row        t=4  guided  chunk=0        14.72 ms  speedup  2.38x
+[schedule ] edge     k=3  row        t=4  guided  chunk=1        14.90 ms  speedup  2.35x
+[schedule ] edge     k=3  row        t=4  guided  chunk=64       15.07 ms  speedup  2.33x
+[schedule ] edge     k=3  row        t=8  static  chunk=0        10.94 ms  speedup  3.21x
+[schedule ] edge     k=3  row        t=8  static  chunk=1        11.06 ms  speedup  3.17x
+[schedule ] edge     k=3  row        t=8  static  chunk=64       11.18 ms  speedup  3.14x
+[schedule ] edge     k=3  row        t=8  dynamic chunk=0         8.51 ms  speedup  4.12x
+[schedule ] edge     k=3  row        t=8  dynamic chunk=1         7.88 ms  speedup  4.45x
+[schedule ] edge     k=3  row        t=8  dynamic chunk=64        8.55 ms  speedup  4.10x
+[schedule ] edge     k=3  row        t=8  guided  chunk=0         9.78 ms  speedup  3.58x
+[schedule ] edge     k=3  row        t=8  guided  chunk=1         8.47 ms  speedup  4.14x
+[schedule ] edge     k=3  row        t=8  guided  chunk=64       12.06 ms  speedup  2.91x
+[schedule ] edge     k=3  row        t=16 static  chunk=0        11.30 ms  speedup  3.10x
+[schedule ] edge     k=3  row        t=16 static  chunk=1        12.61 ms  speedup  2.78x
+[schedule ] edge     k=3  row        t=16 static  chunk=64       11.47 ms  speedup  3.06x
+[schedule ] edge     k=3  row        t=16 dynamic chunk=0        10.71 ms  speedup  3.27x
+[schedule ] edge     k=3  row        t=16 dynamic chunk=1        10.34 ms  speedup  3.39x
+[schedule ] edge     k=3  row        t=16 dynamic chunk=64       10.42 ms  speedup  3.37x
+[schedule ] edge     k=3  row        t=16 guided  chunk=0        10.61 ms  speedup  3.31x
+[schedule ] edge     k=3  row        t=16 guided  chunk=1        10.47 ms  speedup  3.35x
+[schedule ] edge     k=3  row        t=16 guided  chunk=64       10.39 ms  speedup  3.37x
+[tile     ] blur     k=15 tile       t=1  static  chunk=0   tile=16     4898.15 ms  speedup  1.01x
+[tile     ] blur     k=15 tile       t=1  static  chunk=0   tile=32     5130.99 ms  speedup  0.96x
+[tile     ] blur     k=15 tile       t=1  static  chunk=0   tile=64     5278.55 ms  speedup  0.94x
+[tile     ] blur     k=15 tile       t=1  static  chunk=0   tile=128    5110.91 ms  speedup  0.97x
+[tile     ] blur     k=15 tile       t=1  static  chunk=0   tile=256    5082.70 ms  speedup  0.97x
+[tile     ] blur     k=15 tile       t=2  static  chunk=0   tile=16     2810.35 ms  speedup  1.76x
+[tile     ] blur     k=15 tile       t=2  static  chunk=0   tile=32     2759.09 ms  speedup  1.79x
+[tile     ] blur     k=15 tile       t=2  static  chunk=0   tile=64     2785.64 ms  speedup  1.77x
+[tile     ] blur     k=15 tile       t=2  static  chunk=0   tile=128    2840.21 ms  speedup  1.74x
+[tile     ] blur     k=15 tile       t=2  static  chunk=0   tile=256    2815.12 ms  speedup  1.75x
+[tile     ] blur     k=15 tile       t=4  static  chunk=0   tile=16     1846.52 ms  speedup  2.67x
+[tile     ] blur     k=15 tile       t=4  static  chunk=0   tile=32     1956.43 ms  speedup  2.52x
+[tile     ] blur     k=15 tile       t=4  static  chunk=0   tile=64     1995.09 ms  speedup  2.48x
+[tile     ] blur     k=15 tile       t=4  static  chunk=0   tile=128    1891.76 ms  speedup  2.61x
+[tile     ] blur     k=15 tile       t=4  static  chunk=0   tile=256    2236.98 ms  speedup  2.21x
+[tile     ] blur     k=15 tile       t=8  static  chunk=0   tile=16     1381.52 ms  speedup  3.57x
+[tile     ] blur     k=15 tile       t=8  static  chunk=0   tile=32     1374.31 ms  speedup  3.59x
+[tile     ] blur     k=15 tile       t=8  static  chunk=0   tile=64     1217.37 ms  speedup  4.06x
+[tile     ] blur     k=15 tile       t=8  static  chunk=0   tile=128    1414.29 ms  speedup  3.49x
+[tile     ] blur     k=15 tile       t=8  static  chunk=0   tile=256    1235.37 ms  speedup  4.00x
+[tile     ] blur     k=15 tile       t=16 static  chunk=0   tile=16     1242.44 ms  speedup  3.97x
+[tile     ] blur     k=15 tile       t=16 static  chunk=0   tile=32     1088.46 ms  speedup  4.54x
+[tile     ] blur     k=15 tile       t=16 static  chunk=0   tile=64     1115.03 ms  speedup  4.43x
+[tile     ] blur     k=15 tile       t=16 static  chunk=0   tile=128    1264.78 ms  speedup  3.90x
+[tile     ] blur     k=15 tile       t=16 static  chunk=0   tile=256    1158.99 ms  speedup  4.26x
+[tile     ] sharpen  k=3  tile       t=1  static  chunk=0   tile=16      442.05 ms  speedup  0.91x
+[tile     ] sharpen  k=3  tile       t=1  static  chunk=0   tile=32      510.25 ms  speedup  0.79x
+[tile     ] sharpen  k=3  tile       t=1  static  chunk=0   tile=64      477.58 ms  speedup  0.84x
+[tile     ] sharpen  k=3  tile       t=1  static  chunk=0   tile=128     462.80 ms  speedup  0.87x
+[tile     ] sharpen  k=3  tile       t=1  static  chunk=0   tile=256     432.83 ms  speedup  0.93x
+[tile     ] sharpen  k=3  tile       t=2  static  chunk=0   tile=16      247.58 ms  speedup  1.62x
+[tile     ] sharpen  k=3  tile       t=2  static  chunk=0   tile=32      279.92 ms  speedup  1.44x
+[tile     ] sharpen  k=3  tile       t=2  static  chunk=0   tile=64      273.85 ms  speedup  1.47x
+[tile     ] sharpen  k=3  tile       t=2  static  chunk=0   tile=128     245.47 ms  speedup  1.64x
+[tile     ] sharpen  k=3  tile       t=2  static  chunk=0   tile=256     231.94 ms  speedup  1.73x
+[tile     ] sharpen  k=3  tile       t=4  static  chunk=0   tile=16      157.54 ms  speedup  2.55x
+[tile     ] sharpen  k=3  tile       t=4  static  chunk=0   tile=32      162.05 ms  speedup  2.48x
+[tile     ] sharpen  k=3  tile       t=4  static  chunk=0   tile=64      143.69 ms  speedup  2.80x
+[tile     ] sharpen  k=3  tile       t=4  static  chunk=0   tile=128     171.58 ms  speedup  2.34x
+[tile     ] sharpen  k=3  tile       t=4  static  chunk=0   tile=256     174.97 ms  speedup  2.30x
+[tile     ] sharpen  k=3  tile       t=8  static  chunk=0   tile=16      115.31 ms  speedup  3.48x
+[tile     ] sharpen  k=3  tile       t=8  static  chunk=0   tile=32      116.25 ms  speedup  3.46x
+[tile     ] sharpen  k=3  tile       t=8  static  chunk=0   tile=64      148.01 ms  speedup  2.71x
+[tile     ] sharpen  k=3  tile       t=8  static  chunk=0   tile=128     116.93 ms  speedup  3.44x
+[tile     ] sharpen  k=3  tile       t=8  static  chunk=0   tile=256     113.58 ms  speedup  3.54x
+[tile     ] sharpen  k=3  tile       t=16 static  chunk=0   tile=16       93.34 ms  speedup  4.30x
+[tile     ] sharpen  k=3  tile       t=16 static  chunk=0   tile=32       91.33 ms  speedup  4.40x
+[tile     ] sharpen  k=3  tile       t=16 static  chunk=0   tile=64       87.87 ms  speedup  4.57x
+[tile     ] sharpen  k=3  tile       t=16 static  chunk=0   tile=128      95.04 ms  speedup  4.23x
+[tile     ] sharpen  k=3  tile       t=16 static  chunk=0   tile=256      87.53 ms  speedup  4.59x
+[tile     ] edge     k=3  tile       t=1  static  chunk=0   tile=16       42.10 ms  speedup  0.83x
+[tile     ] edge     k=3  tile       t=1  static  chunk=0   tile=32       41.15 ms  speedup  0.85x
+[tile     ] edge     k=3  tile       t=1  static  chunk=0   tile=64       40.26 ms  speedup  0.87x
+[tile     ] edge     k=3  tile       t=1  static  chunk=0   tile=128      37.64 ms  speedup  0.93x
+[tile     ] edge     k=3  tile       t=1  static  chunk=0   tile=256      44.20 ms  speedup  0.79x
+[tile     ] edge     k=3  tile       t=2  static  chunk=0   tile=16       26.93 ms  speedup  1.30x
+[tile     ] edge     k=3  tile       t=2  static  chunk=0   tile=32       22.88 ms  speedup  1.53x
+[tile     ] edge     k=3  tile       t=2  static  chunk=0   tile=64       20.86 ms  speedup  1.68x
+[tile     ] edge     k=3  tile       t=2  static  chunk=0   tile=128      26.06 ms  speedup  1.35x
+[tile     ] edge     k=3  tile       t=2  static  chunk=0   tile=256      30.36 ms  speedup  1.16x
+[tile     ] edge     k=3  tile       t=4  static  chunk=0   tile=16       22.47 ms  speedup  1.56x
+[tile     ] edge     k=3  tile       t=4  static  chunk=0   tile=32       18.62 ms  speedup  1.88x
+[tile     ] edge     k=3  tile       t=4  static  chunk=0   tile=64       18.56 ms  speedup  1.89x
+[tile     ] edge     k=3  tile       t=4  static  chunk=0   tile=128      18.38 ms  speedup  1.91x
+[tile     ] edge     k=3  tile       t=4  static  chunk=0   tile=256      18.91 ms  speedup  1.85x
+[tile     ] edge     k=3  tile       t=8  static  chunk=0   tile=16       15.72 ms  speedup  2.23x
+[tile     ] edge     k=3  tile       t=8  static  chunk=0   tile=32       17.37 ms  speedup  2.02x
+[tile     ] edge     k=3  tile       t=8  static  chunk=0   tile=64       13.77 ms  speedup  2.55x
+[tile     ] edge     k=3  tile       t=8  static  chunk=0   tile=128      13.48 ms  speedup  2.60x
+[tile     ] edge     k=3  tile       t=8  static  chunk=0   tile=256      13.40 ms  speedup  2.62x
+[tile     ] edge     k=3  tile       t=16 static  chunk=0   tile=16       13.66 ms  speedup  2.57x
+[tile     ] edge     k=3  tile       t=16 static  chunk=0   tile=32       13.34 ms  speedup  2.63x
+[tile     ] edge     k=3  tile       t=16 static  chunk=0   tile=64       13.17 ms  speedup  2.66x
+[tile     ] edge     k=3  tile       t=16 static  chunk=0   tile=128      13.58 ms  speedup  2.58x
+[tile     ] edge     k=3  tile       t=16 static  chunk=0   tile=256      15.03 ms  speedup  2.33x
+[separable] blur     k=7  sequential    1320.14 ms
+[separable] blur_sep k=7  sequential     254.04 ms
+[separable] k=7 sequential: separable is 5.20x faster than naive
+[separable] blur     k=7  row        t=1  static  chunk=0      1189.79 ms  speedup  1.11x
+[separable] blur_sep k=7  row        t=1  static  chunk=0       252.73 ms  speedup  1.01x
+[separable] blur     k=7  row        t=2  static  chunk=0       732.49 ms  speedup  1.80x
+[separable] blur_sep k=7  row        t=2  static  chunk=0       151.25 ms  speedup  1.68x
+[separable] blur     k=7  row        t=4  static  chunk=0       486.81 ms  speedup  2.71x
+[separable] blur_sep k=7  row        t=4  static  chunk=0       108.69 ms  speedup  2.34x
+[separable] blur     k=7  row        t=8  static  chunk=0       257.58 ms  speedup  5.13x
+[separable] blur_sep k=7  row        t=8  static  chunk=0        57.91 ms  speedup  4.39x
+[separable] blur     k=7  row        t=16 static  chunk=0       297.41 ms  speedup  4.44x
+[separable] blur_sep k=7  row        t=16 static  chunk=0        73.84 ms  speedup  3.44x
+[separable] blur_sep k=15 sequential     407.14 ms
+[separable] k=15 sequential: separable is 12.13x faster than naive
+[separable] blur     k=15 row        t=1  static  chunk=0      4967.67 ms  speedup  0.99x
+[separable] blur_sep k=15 row        t=1  static  chunk=0       409.78 ms  speedup  0.99x
+[separable] blur     k=15 row        t=2  static  chunk=0      2769.02 ms  speedup  1.78x
+[separable] blur_sep k=15 row        t=2  static  chunk=0       217.85 ms  speedup  1.87x
+[separable] blur     k=15 row        t=4  static  chunk=0      1787.43 ms  speedup  2.76x
+[separable] blur_sep k=15 row        t=4  static  chunk=0       174.30 ms  speedup  2.34x
+[separable] blur     k=15 row        t=8  static  chunk=0      1315.68 ms  speedup  3.75x
+[separable] blur_sep k=15 row        t=8  static  chunk=0       135.93 ms  speedup  3.00x
+[separable] blur     k=15 row        t=16 static  chunk=0      1128.90 ms  speedup  4.37x
+[separable] blur_sep k=15 row        t=16 static  chunk=0       117.78 ms  speedup  3.46x
+[separable] blur     k=31 sequential   22738.65 ms
+[separable] blur_sep k=31 sequential     844.24 ms
+[separable] k=31 sequential: separable is 26.93x faster than naive
+[separable] blur     k=31 row        t=1  static  chunk=0     23070.79 ms  speedup  0.99x
+[separable] blur_sep k=31 row        t=1  static  chunk=0       853.24 ms  speedup  0.99x
+[separable] blur     k=31 row        t=2  static  chunk=0     12532.03 ms  speedup  1.81x
+[separable] blur_sep k=31 row        t=2  static  chunk=0       501.84 ms  speedup  1.68x
+[separable] blur     k=31 row        t=4  static  chunk=0      7794.87 ms  speedup  2.92x
+[separable] blur_sep k=31 row        t=4  static  chunk=0       343.57 ms  speedup  2.46x
+[separable] blur     k=31 row        t=8  static  chunk=0      4984.03 ms  speedup  4.56x
+[separable] blur_sep k=31 row        t=8  static  chunk=0       220.26 ms  speedup  3.83x
+[separable] blur     k=31 row        t=16 static  chunk=0      4665.28 ms  speedup  4.87x
+[separable] blur_sep k=31 row        t=16 static  chunk=0       204.84 ms  speedup  4.12x
+
+Done in 1785.2 s. Results written to results/full.csv

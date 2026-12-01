@@ -1,0 +1,7 @@
+date: Tue Dec  1 08:48:11 2026
+logical_processors: 2
+openmp_version: 201511
+opencv_version: 4.6.0
+compiler: 13.3.0
+workload: synthetic image 1600x1200x3
+command: ./build/benchmark --size 1600x1200 --threads 1,2,4 --chunks 0,64 --tiles 32,128 --blur-sizes 7,15 --reps 3 --out sample_results/results.csv

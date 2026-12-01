@@ -1,0 +1,14 @@
+# Build output and temporary files
+build/
+__pycache__/
+gui_output.png
+.claude/
+
+# Quick test runs, loose logs and graphs made from the sample data
+sample_results_log.txt
+results/quick*
+plots/*
+!plots/full/
+
+# Demo picture: a Windows wallpaper, not ours to share
+images/
