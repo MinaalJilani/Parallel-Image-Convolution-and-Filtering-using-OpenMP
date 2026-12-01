@@ -9,7 +9,7 @@ include/convolution.hpp   the library API (read this first)
 src/convolution.cpp       filters + the OpenMP work splitting
 src/test_correctness.cpp  checks every parallel config against sequential and OpenCV
 src/benchmark.cpp         sweeps threads / schedules / chunks / tiles, writes CSV
-src/gui.cpp               demo window: before/after, thread slider, live timing
+src/gui.cpp               demo window: before/after, thread buttons, live timing
 scripts/plot_results.py   turns a benchmark CSV into report graphs
 CMakeLists.txt            build file
 test_output/              before/after images from the correctness test
@@ -92,10 +92,12 @@ PNGs go to `plots/run1/`. Set `--cores` to your number of physical cores.
 
 **4. Demo GUI**
 ```
-./build/gui                # synthetic picture
+./build/gui                # images/landscape.png if present, else a generated picture
 ./build/gui photo.jpg      # your own image
 ```
-Move the **Filter** slider (0 naive blur, 1 separable blur, 2 sharpen, 3 edge) or the **Threads** slider and the picture is filtered again, showing sequential time, parallel time and speedup. Each time shown is the middle of 3 runs. The parallel run splits rows with static scheduling. The window starts zoomed in 2x so the filter effects are visible; press `z` for the whole picture and click on it to zoom into that spot. Keys: `r` measure again, `s` save `gui_output.png`, `q` quit. Under WSL this needs WSLg (Windows 11).
+Click a **filter** button and a **thread count** button to see the picture before and after, the sequential and parallel times, speedup and efficiency. Measuring runs on a second thread, so the window stays responsive. Each time shown is the middle of at least 3 runs (more for very fast filters), and the parallel run splits rows with static scheduling. Results are remembered until you press **Measure again**, and each thread button shows the speedup measured so far.
+
+The window starts zoomed in 2x so the filter effects are visible. Click a picture to move the close-up, or use **Whole picture** and click to zoom into a spot. Keys: `z` zoom, `r` measure again, `s` save `gui_output.png`, `q` quit. Pictures larger than 1280 pixels are shrunk first, so GUI timings differ from the benchmark. Under WSL this needs WSLg (Windows 11).
 
 ## CSV columns
 
